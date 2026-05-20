@@ -1,0 +1,58 @@
+:::TASK:::
+
+Build a tool that assesses the strength of a password based on criteria such as LENGTH, presence of UPPERCASE, LOWERCASE, NUMBERS, SPECIAL characters. provide feedback to user on the password's strength.
+=======================================================================================================
+
+:::BREAKDOWN:::
+
+Welcome
+request username
+request password
+
+check for username
+check for uppercase count
+check for lowercase count
+check for number count
+check for special character count
+check overall count
+
+A LITTLE RESEARCH WRITE UP DURING PROJECT
+
+# Password Security Auditor Documentation
+
+## Overview
+
+The Password Security Auditor is a Python-based command-line application developed to analyze password strength and identify weak security patterns. The tool evaluates passwords using multiple security checks such as length validation, uppercase and lowercase detection, number and symbol analysis, sequential pattern detection, repeated character identification, and weak password recognition.
+
+The main objective of the project is to promote secure password practices and improve understanding of authentication security concepts commonly used in cybersecurity environments.
+
+## Features
+
+* Password strength analysis
+* Weak password detection
+* Sequential pattern detection
+* Repeated character analysis
+* Special character validation
+* Security scoring system
+* Actionable password improvement recommendations
+
+## Technologies Used
+
+* Python 3
+* Regular Expressions (`re`)
+* String Processing
+* Git & GitHub
+
+## Security Concepts Covered
+
+This project explores important cybersecurity concepts including:
+
+* Password policies
+* Dictionary attacks
+* Brute-force attack prevention
+* Authentication security
+* Secure password creation practices
+
+## Conclusion
+
+The Password Security Auditor project strengthened my understanding of cybersecurity fundamentals, Python programming, and secure authentication practices. It also improved my ability to design CLI-based security tools and implement pattern-based password analysis techniques.
